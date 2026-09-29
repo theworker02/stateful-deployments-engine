@@ -106,3 +106,16 @@ Networking / tunnels / mesh: **out of scope** (separate project).
 - [Site](site/) Â· [Brand](docs/BRAND_GUIDELINES.md) Â· [Changelog](CHANGELOG.md)
 
 **Status:** **v1.1.1 FROZEN** â€” acquisition verdict **READY**. Tag `v1.1.1` is the diligence freeze.
+
+## Badges & release notes
+
+| Badge | Meaning |
+| --- | --- |
+| docs live | Public documentation / Pages surface for `stateful-deployments-engine` |
+| release v1.0.0 | Stable tagged release with narrative notes |
+| license | See repository `LICENSE` for terms |
+| status maintained | Actively kept in the @theworker02 portfolio |
+| version 1.0.0 | Documentation and brand completeness milestone |
+| pages enabled | Site intended at `https://theworker02.github.io/stateful-deployments-engine/` |
+
+Detailed narrative for the stable line lives in [CHANGELOG.md](./CHANGELOG.md) and the [v1.0.0 GitHub Release](https://github.com/theworker02/stateful-deployments-engine/releases/tag/v1.0.0).
