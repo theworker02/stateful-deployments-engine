@@ -1,7 +1,7 @@
 // Package sdesdk is the public Go SDK for applications to journal mutations
 // into the Stateful Deployments Engine without importing internal packages.
 //
-// Evaluation / proprietary license applies — see repository LICENSE.
+// MIT License applies — see repository LICENSE.
 package sdesdk
 
 import (

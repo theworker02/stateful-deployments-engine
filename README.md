@@ -5,7 +5,7 @@
 
 ## License & acquisition
 
-This project is **proprietary**. Production use, redistribution, and commercial deployment require a written commercial license or completed acquisition. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
+The MIT License permits production use, redistribution and commercial deployment. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
 
 
 <p align="center">
@@ -15,7 +15,7 @@ This project is **proprietary**. Production use, redistribution, and commercial 
 <p align="center">
   <img alt="version" src="https://img.shields.io/badge/version-1.1.1-0B3D2E"/>
   <img alt="status" src="https://img.shields.io/badge/status-FROZEN-1F7A5C"/>
-  <img alt="license" src="https://img.shields.io/badge/license-Proprietary%20Pre--Acquisition-red"/>
+  <img alt="license" src="https://img.shields.io/badge/license-MIT-red"/>
   <img alt="go" src="https://img.shields.io/badge/go-1.22+-00ADD8"/>
   <a href=".github/workflows/test.yml"><img alt="ci" src="https://img.shields.io/badge/ci-test.yml-1F7A5C"/></a>
   <a href=".github/workflows/pages.yml"><img alt="pages" src="https://img.shields.io/badge/live%20demo-GitHub%20Pages-1F7A5C"/></a>
@@ -85,7 +85,7 @@ Railway already offers volumes, backups, Postgres PITR, logical dumps, and live 
 SDE targets **generic FS/state mobility** and independent escrowed recovery. See
 [`docs/RAILWAY_GAP_MATRIX.md`](docs/RAILWAY_GAP_MATRIX.md).
 
-**License:** Proprietary Pre-Acquisition â€” [`LICENSE`](./LICENSE).  
+**License:** MIT — [`LICENSE`](./LICENSE).  
 **Acquisition:** [`ACQUISITION_READINESS_REPORT.md`](./ACQUISITION_READINESS_REPORT.md) â€” **READY**
 
 ## Architecture

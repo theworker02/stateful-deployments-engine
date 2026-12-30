@@ -16,8 +16,7 @@ No. It is a **labeled browser simulation**. Real evidence: `evaluate.ps1`.
 
 ### Can I use this in production under the current license?
 
-Only under a written acquisition or commercial license. See `LICENSE`
-(Proprietary Pre-Acquisition). Evaluation viewing is allowed.
+Yes. See the MIT License in `LICENSE`.
 
 ### How do I enable live Railway GraphQL?
 

@@ -1,6 +1,6 @@
 # Operator Runbook
 
-Day-2 operations for the Stateful Deployments Engine (evaluation / lab use under proprietary license).
+Day-2 operations for the Stateful Deployments Engine (evaluation / lab use).
 
 ## Workspace layout
 
@@ -56,4 +56,4 @@ Every successful or failed deploy should leave a receipt under `receipts/`:
 
 ## Escalation
 
-Production use requires a written Agreement. Security issues: `SECURITY.md`.
+The MIT License permits production use. Security issues: `SECURITY.md`.

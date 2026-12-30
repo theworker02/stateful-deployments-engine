@@ -1,6 +1,6 @@
 # Cutover Protocol
 
-**Proprietary** — Stateful Deployments Engine (SDE)  
+**MIT License** — Stateful Deployments Engine (SDE)  
 Detailed state machine for transactional stateful deployment. Normative behavior
 for the State Transition Coordinator; adapters implement platform primitives
 only.

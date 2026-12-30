@@ -4,7 +4,7 @@
 Stateful Deployments Engine (SDE)  
 Owner: Matthew Looney / GitHub [`theworker02`](https://github.com/theworker02)  
 Status: **v1.1.1 FROZEN** — acquisition diligence freeze (core + live GraphQL opt-in + CLI + evaluate + Pages proof + expanded acquisition pack)  
-License: Proprietary — see `LICENSE`. No production use without a written Agreement.
+Software license: MIT. See LICENSE.
 
 This document is an acquisition and diligence brief for platform-engineering and
 corporate-development readers. It is not a solicitation of investment securities,
@@ -298,5 +298,4 @@ in-repo).
 ---
 
 **CONFIDENTIAL.** © 2026 Matthew Looney / theworker02. All rights reserved.
-Unauthorized production use or redistribution is prohibited under the
-Proprietary Pre-Acquisition License.
+Production use and redistribution of the software are permitted under the MIT License.
