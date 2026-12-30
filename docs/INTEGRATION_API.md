@@ -2,7 +2,7 @@
 
 Public surface for embedding SDE as a **library**, **CLI**, or **control-plane** component.
 
-**License:** Proprietary Pre-Acquisition (`LICENSE`). Independent project; not affiliated with Railway.
+**License:** MIT (`LICENSE`). Independent project; not affiliated with Railway.
 
 ## Modes
 

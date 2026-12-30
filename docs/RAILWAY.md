@@ -1,6 +1,6 @@
 # Railway Integration Strategy
 
-**Proprietary** — Stateful Deployments Engine (SDE)  
+**MIT License** — Stateful Deployments Engine (SDE)  
 First production adapter target. Companion to `ARCHITECTURE.md` and
 `ACQUISITION.md`.
 

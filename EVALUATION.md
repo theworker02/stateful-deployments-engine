@@ -1,9 +1,8 @@
 # Evaluation Guide
 
-**Proprietary / Pre-Acquisition** — for platform engineering diligence.  
+**Acquisition review** — for platform engineering diligence.  
 Run these procedures yourself. Do **not** treat marketing claims or third-party
-screenshots as evidence. SDE is not licensed for production use without a
-written Agreement (`LICENSE`).
+screenshots as evidence. The MIT License permits production use of SDE.
 
 ---
 
@@ -106,7 +105,7 @@ These are **engineering gates for continued diligence**, not contractual SLAs.
 | A4 | Bench runs without panic; reports barrier-related timing |
 | A5 | Verifier logic is inspectable and used as a cutover gate |
 | A6 | Railway adapter documents dual-service strategy and does **not** claim concurrent single-volume mounts |
-| A7 | License/`NOTICE` clearly proprietary; no accidental Apache claim in README |
+| A7 | License/`NOTICE` identify MIT consistently with the README |
 | A8 | Failure model for verify-fail-under-barrier leaves active serving (`ARCHITECTURE.md`) |
 
 **Explicit non-criteria at v0.1.0-dev**

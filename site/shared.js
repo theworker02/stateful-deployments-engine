@@ -43,7 +43,7 @@
     host.innerHTML = `
       <p><strong>SDE v1.1.1 FROZEN</strong> — browser pages are labeled simulations.
       Local evaluation: <code>evaluate.ps1</code> / <code>evaluate.sh</code>.</p>
-      <p>Independent project. Proprietary Pre-Acquisition License. No Railway trademarks used as branding.</p>`;
+      <p>Independent project. MIT License. No Railway trademarks used as branding.</p>`;
   }
 
   mountHeader();
